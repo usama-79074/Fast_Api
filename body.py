@@ -16,4 +16,8 @@ def create_person(person: Person):
         "data": person,
         "Adress":"kps road Raheem Town Ferozwla District Shiekhupura"
     }
-    
+
+
+#PYDANTIC LIBARARY USE FOR DATA VALIDATION
+
+
